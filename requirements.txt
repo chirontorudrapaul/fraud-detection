@@ -1,0 +1,8 @@
+pandas
+scikit-learn
+imbalanced-learn
+mlflow
+fastapi
+uvicorn
+pyyaml
+joblib

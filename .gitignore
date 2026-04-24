@@ -1,0 +1,6 @@
+dataset.csv
+venv/
+__pycache__/
+mlruns/
+model.pkl
+mlflow.db
