@@ -3,16 +3,24 @@
 ## 📌 Overview
 
 This project implements a **complete end-to-end Machine Learning pipeline** for detecting fraudulent credit card transactions.
-It follows **industry-level best practices**, including modular architecture, data preprocessing, imbalance handling, hyperparameter tuning, experiment tracking, and API deployment.
+
+It follows **industry-level practices**, including:
+
+* Modular architecture
+* Data preprocessing
+* Imbalance handling
+* Hyperparameter tuning
+* Experiment tracking
+* API deployment
 
 ---
 
 ## 🎯 Objectives
 
-* Detect fraudulent transactions with high accuracy
-* Handle highly imbalanced datasets effectively
-* Build a scalable and maintainable ML system
-* Deploy the model for real-time prediction
+* Detect fraudulent transactions accurately
+* Handle highly imbalanced datasets
+* Build a scalable ML system
+* Enable real-time prediction via API
 
 ---
 
@@ -20,16 +28,16 @@ It follows **industry-level best practices**, including modular architecture, da
 
 * 📊 Data preprocessing (cleaning + scaling)
 * ⚖️ Imbalance handling using **SMOTE**
-* 🤖 Machine Learning model (Logistic Regression)
+* 🤖 Logistic Regression (optimized)
 * 🔍 Hyperparameter tuning using **GridSearchCV**
 * 📈 Evaluation metrics:
 
   * Accuracy
   * F1 Score
   * ROC-AUC
-* 📊 Experiment tracking using **MLflow**
+* 📊 Experiment tracking with **MLflow**
 * 🌐 API deployment using **FastAPI**
-* 🧩 Modular and scalable project structure
+* 🧩 Clean, modular project structure
 
 ---
 
@@ -37,16 +45,15 @@ It follows **industry-level best practices**, including modular architecture, da
 
 ```
 fraud-detection/
-├── dataset.csv
 ├── configs/
 │   └── config.yaml
 ├── src/
-│   ├── data/          # Data loading & preprocessing
-│   ├── models/        # Model & evaluation
-│   ├── pipeline/      # Training pipeline
-│   ├── tuning/        # Hyperparameter tuning
-│   ├── utils/         # Config & logging
-│   └── api/           # FastAPI app
+│   ├── data/
+│   ├── models/
+│   ├── pipeline/
+│   ├── tuning/
+│   ├── utils/
+│   └── api/
 ├── main.py
 ├── requirements.txt
 └── README.md
@@ -54,10 +61,27 @@ fraud-detection/
 
 ---
 
+## 📊 Dataset
+
+Due to GitHub file size limitations, the dataset is not included.
+
+👉 Download dataset from:
+https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
+
+👉 After downloading:
+
+* Place it in the project root as:
+
+```
+dataset.csv
+```
+
+---
+
 ## ⚙️ Installation
 
 ```bash
-git clone https://github.com/your-username/fraud-detection.git
+git clone https://github.com/chirontorudrapaul/fraud-detection.git
 cd fraud-detection
 
 python3 -m venv venv
@@ -70,7 +94,7 @@ pip install -r requirements.txt
 
 ## 🚀 How to Run
 
-### ▶️ 1. Train the Model
+### ▶️ Train Model
 
 ```bash
 export PYTHONPATH=$PWD
@@ -84,39 +108,29 @@ python main.py
 * Handle imbalance
 * Tune model
 * Train model
-* Save model (`model.pkl`)
+* Save trained model (`model.pkl`)
 
 ---
 
-### 📊 2. Run MLflow UI
+### 📊 Run MLflow UI
 
 ```bash
 mlflow ui
 ```
 
-Open in browser:
-
-```
+Open:
 http://127.0.0.1:5000
-```
-
-👉 Track experiments, metrics, and models
 
 ---
 
-### 🌐 3. Run API Server
+### 🌐 Run API
 
 ```bash
 uvicorn src.api.app:app --reload
 ```
 
 Open:
-
-```
 http://127.0.0.1:8000/docs
-```
-
-👉 Interactive Swagger UI for testing API
 
 ---
 
@@ -157,37 +171,32 @@ POST /predict
 | F1 Score | ~0.94 |
 | ROC-AUC  | ~0.98 |
 
-### 🔍 Classification Summary
-
-* High precision and recall for both classes
-* Balanced performance despite imbalanced dataset
-
 ---
 
 ## 🧠 Technical Highlights
 
 * Used **SMOTE** to handle class imbalance
 * Focused on **F1 Score & ROC-AUC** (better than accuracy for fraud detection)
-* Implemented **modular architecture** (industry standard)
+* Built a **modular ML pipeline**
 * Used **MLflow** for experiment tracking
-* Built **API using FastAPI** for real-time predictions
+* Deployed model with **FastAPI**
 
 ---
 
-## ⚠️ Known Issues
+## ⚠️ Notes
 
-* Logistic Regression `penalty` warning (due to sklearn version)
-* Can be fixed by updating parameter usage
+* Dataset is excluded due to GitHub size limit (>100MB)
+* Some sklearn warnings may appear (non-critical)
 
 ---
 
 ## 🔮 Future Improvements
 
 * Add advanced models (XGBoost, LightGBM)
-* Use Optuna for smarter tuning
-* Deploy using Docker
-* Build real-time streaming system (Kafka)
-* Add frontend dashboard (Streamlit)
+* Use Optuna for tuning
+* Dockerize the project
+* Deploy on cloud (AWS/GCP)
+* Build frontend dashboard (Streamlit)
 
 ---
 
@@ -201,8 +210,8 @@ POST /predict
 
 This project demonstrates:
 
-* End-to-end ML pipeline design
-* Real-world problem solving (fraud detection)
+* End-to-end ML system design
+* Real-world fraud detection solution
 * Production-level coding practices
 * API deployment skills
 
@@ -217,4 +226,4 @@ This project demonstrates:
 ## 🚀 Final Note
 
 This is not just a model —
-👉 It is a **complete ML system** ready for real-world applications.
+👉 it is a **complete, production-style ML system**.
